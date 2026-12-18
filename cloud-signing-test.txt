@@ -1,1 +1,0 @@
-This file tests GitHub API commit signing on the Cloud test branch.
